@@ -52,7 +52,7 @@ As the account owner, you may:
 
 For questions about this Privacy Policy or how your data is handled, contact:
 
-**Email:** [your-email@example.com]
+**Email:** talisettycharan@gmail.com
 
 ---
 
